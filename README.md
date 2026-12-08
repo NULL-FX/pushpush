@@ -192,5 +192,9 @@ powershell -ExecutionPolicy Bypass -File scripts\package-windows.ps1
 
 ---
 
+## 下一版本预期
+- **录取帧率选择**自主选择录取遥测的帧率信息减少储存占用
+
+
 <p align="center"><img src="docs/screenshots/timing-line.svg" width="60%" alt=""></p>
 
