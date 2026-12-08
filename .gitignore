@@ -1,0 +1,18 @@
+# 本地 Flutter SDK 与构建产物
+.tools/
+release/
+**/build/
+**/.dart_tool/
+**/ephemeral/
+
+# 站点下载目录中的历史发布包（由 Release 页面提供，不入库）
+website/downloads/*.zip
+
+# 混淆符号：仅保留在本地，禁止提交（提交即可还原混淆后的符号）
+*.symbols
+app.*.map.json
+
+# 系统与编辑器临时文件
+Thumbs.db
+desktop.ini
+~$*
