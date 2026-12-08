@@ -119,8 +119,6 @@ stateDiagram-v2
 
 开车时看到的是实时仪表；跑完之后，同一套卡片变成回放画面——时间条按圈打点，曲线跟随播放位置滚动，两圈可以叠在一起对比。
 
-![回放](docs/screenshots/02-replay.png)
-
 *回放页：时间条按圈号在每圈起点打点；折线图默认只显示播放位置前后约 15 秒，可切「总览」看整圈；0.5x / 1x / 2x 与微秒级拖动。*
 
 ### 卡片与悬浮窗
@@ -129,7 +127,6 @@ stateDiagram-v2
 
 | 场次与赛道位置 | 胎压、G 值与胎温 |
 |---|---|
-| ![卡片](docs/screenshots/03-cards-track.png) | ![卡片](docs/screenshots/04-cards-tires.png) |
 
 *赛道位置由车辆实时世界坐标拼出轮廓，只叠加当前位置与圈进度，不依赖资料库赛道图；进维修区或坐标跳变时会断开，不会画出穿越赛道的连线。*
 
@@ -137,7 +134,6 @@ stateDiagram-v2
 
 | 成绩 | 赛道攻略 |
 |---|---|
-| ![数据](docs/screenshots/05-sessions.png) | ![赛道](docs/screenshots/07-track-guide.png) |
 
 同场次判定为「游戏相同 + 赛道名归一化后互相包含 + 场次类型相同 + 开始时间差 ≤ 10 分钟」，命中时以成绩文件覆盖历史录制，避免同一场车算两次。里程优先取真实里程，缺失时按 `圈数 × 赛道长度` 推算，实在确定不了的场次单独归入「未知赛道」，不污染其他数字。
 
@@ -241,5 +237,3 @@ powershell -ExecutionPolicy Bypass -File scripts\package-windows.ps1
 
 <p align="center"><img src="docs/screenshots/timing-line.svg" width="60%" alt=""></p>
 
-<p align="center"><code>pushpush 1.0.0-beta</code> · Windows x64 · 非官方项目，与 Kunos Simulazioni 无关联<br>
-ACC / AC 为其各自权利人的商标 · 工程结构与内部约定见 <a href="PROJECT_GUIDE.md">PROJECT_GUIDE.md</a></p>
